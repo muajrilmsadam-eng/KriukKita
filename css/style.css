@@ -1,0 +1,745 @@
+
+/* =========================================
+   1. PENGATURAN DASAR
+========================================= */
+
+:root {
+    --cokelat-gelap: #542B19;
+    --cokelat: #713B20;
+    --cokelat-muda: #96552D;
+    --oranye: #D98232;
+    --oranye-muda: #F5C78F;
+    --krem: #FFF9F1;
+    --putih: #FFFFFF;
+    --teks: #39291F;
+    --teks-muda: #806E60;
+    --garis: #EDE1D4;
+    --merah: #C74735;
+
+    --bayangan: 0 8px 25px rgba(77, 45, 23, 0.07);
+    --radius: 16px;
+    --transisi: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--krem);
+    color: var(--teks);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+header {
+    background: linear-gradient(
+        135deg,
+        var(--cokelat-gelap),
+        var(--cokelat-muda)
+    );
+    color: var(--putih);
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid var(--oranye);
+}
+
+.header-container {
+    max-width: 1180px;
+    margin: auto;
+}
+
+header h1 {
+    color: var(--putih);
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+}
+
+header p {
+    color: #FFE2BB;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   3. NAVIGASI
+========================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    padding: 13px 18px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 4px 18px rgba(70, 40, 20, 0.08);
+}
+
+nav a {
+    color: var(--cokelat);
+    font-size: 14px;
+    font-weight: 650;
+    padding: 9px 15px;
+    border-radius: 8px;
+    transition: var(--transisi);
+}
+
+nav a:hover {
+    background: #FFF0D9;
+    color: #C16A20;
+}
+
+
+/* =========================================
+   4. KONTEN UTAMA
+========================================= */
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 38px auto;
+    padding: 0 22px;
+}
+
+section {
+    background: var(--putih);
+    padding: 48px 40px;
+    margin-bottom: 32px;
+    border: 1px solid rgba(237, 225, 212, 0.7);
+    border-radius: var(--radius);
+    box-shadow: var(--bayangan);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.section-title h2 {
+    color: var(--cokelat);
+    font-size: 29px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    line-height: 1.35;
+}
+
+.section-title p {
+    color: var(--teks-muda);
+    font-size: 15px;
+}
+
+
+/* =========================================
+   5. BERANDA / HERO
+========================================= */
+
+.hero {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 65px 35px;
+    background: linear-gradient(
+        135deg,
+        #FFF1DC,
+        #F9D5A5
+    );
+
+    border: 1px solid #F2D5B0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 760px;
+    width: 100%;
+    margin: auto;
+}
+
+.hero-content h2 {
+    color: #68391F;
+    font-size: 43px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    color: #72513B;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.tombol {
+    display: inline-block;
+    background: var(--cokelat);
+    color: var(--putih);
+
+    padding: 13px 28px;
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 700;
+    transition: var(--transisi);
+}
+
+.tombol:hover {
+    background: var(--oranye);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(135, 71, 31, 0.2);
+}
+
+
+/* =========================================
+   6. KATALOG PRODUK
+========================================= */
+
+.produk-section {
+    padding: 48px 35px;
+}
+
+.status-produk {
+    text-align: center;
+    color: var(--teks-muda);
+    font-size: 13px;
+    margin: -12px 0 22px;
+}
+
+.status-produk:empty {
+    display: none;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.produk-card {
+    display: flex;
+    flex-direction: column;
+
+    background: var(--putih);
+    border: 1px solid var(--garis);
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(65, 39, 20, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produk-card:hover {
+    border-color: #E9B77B;
+}
+
+.produk-card img {
+    display: block;
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+    background: #F8EFE4;
+}
+
+.produk-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 21px;
+}
+
+.produk-info h3 {
+    color: var(--cokelat);
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+
+.produk-info p {
+    color: var(--teks-muda);
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 45px;
+    margin-bottom: 14px;
+}
+
+.produk-info span {
+    display: block;
+    color: var(--oranye);
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: auto;
+    margin-bottom: 17px;
+}
+
+.produk-info button {
+    width: 100%;
+    padding: 12px;
+
+    background: var(--cokelat);
+    color: var(--putih);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transisi);
+}
+
+.produk-info button:hover {
+    background: var(--oranye);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   7. TENTANG KAMI
+========================================= */
+
+#tentang {
+    background: #FFFCF7;
+}
+
+.tentang-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+#tentang p {
+    color: #6F5948;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#tentang p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   8. FORM PEMESANAN
+========================================= */
+
+.pesanan-section {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 48px;
+}
+
+#formPesanan {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--cokelat);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px 15px;
+
+    border: 1px solid #E2D2C1;
+    border-radius: 9px;
+
+    background: #FFFCF8;
+    color: var(--teks);
+    font-size: 14px;
+    outline: none;
+
+    transition: var(--transisi);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--oranye);
+    box-shadow: 0 0 0 3px rgba(217, 138, 60, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #A99A8C;
+}
+
+#formPesanan button {
+    width: 100%;
+    padding: 14px;
+
+    background: var(--cokelat);
+    color: var(--putih);
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 750;
+    transition: var(--transisi);
+}
+
+#formPesanan button:hover {
+    background: var(--oranye);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   9. DATA PESANAN
+========================================= */
+
+.data-pesanan-section {
+    padding: 48px 30px;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 10px;
+    border: 1px solid var(--garis);
+}
+
+.table-container table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: var(--putih);
+}
+
+thead {
+    background: var(--cokelat);
+    color: var(--putih);
+}
+
+th,
+td {
+    padding: 15px 12px;
+    text-align: center;
+    border-bottom: 1px solid #F0E6DB;
+    font-size: 14px;
+}
+
+th {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #FFF8EE;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tombol-hapus {
+    background: var(--merah);
+    color: var(--putih);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: var(--transisi);
+}
+
+.tombol-hapus:hover {
+    background: #9F3024;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   10. KONTAK
+========================================= */
+
+#kontak {
+    background: #FFFCF7;
+    text-align: center;
+}
+
+.kontak-content p {
+    color: #6F5948;
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.kontak-content a {
+    color: #C16A20;
+    font-weight: 700;
+    transition: var(--transisi);
+}
+
+.kontak-content a:hover {
+    color: var(--cokelat);
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        var(--cokelat-gelap),
+        var(--cokelat)
+    );
+
+    color: #FCEBD8;
+    text-align: center;
+
+    padding: 25px 15px;
+    margin-top: 40px;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   12. EFEK FOKUS KEYBOARD
+========================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--oranye);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   13. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    main {
+        max-width: 850px;
+    }
+
+    .produk-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 38px 25px;
+    }
+
+}
+
+
+/* =========================================
+   14. RESPONSIVE HP
+========================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    nav {
+        gap: 5px;
+        padding: 10px 7px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+
+    main {
+        padding: 0 12px;
+        margin: 22px auto;
+    }
+
+    section {
+        padding: 30px 17px;
+        margin-bottom: 22px;
+        border-radius: 13px;
+    }
+
+    .section-title {
+        margin-bottom: 25px;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+
+    .section-title p {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 320px;
+        padding: 40px 18px;
+    }
+
+    .hero-content h2 {
+        font-size: 29px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .produk-section {
+        padding: 32px 15px;
+    }
+
+    .produk-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .produk-card img {
+        height: 230px;
+    }
+
+    .produk-info {
+        padding: 18px;
+    }
+
+    .pesanan-section {
+        padding: 30px 18px;
+    }
+
+    .data-pesanan-section {
+        padding: 30px 15px;
+    }
+
+    .kontak-content p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 20px 12px;
+    }
+
+}
+
+
+/* =========================================
+   15. RESPONSIVE LAYAR KECIL
+========================================= */
+
+@media (max-width: 360px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 6px 7px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .produk-card img {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================
+   16. PENGATURAN PENGURANGAN ANIMASI
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
