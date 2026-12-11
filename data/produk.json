@@ -1,0 +1,57 @@
+
+[
+    {
+        "nama": "Keripik Singkong Original",
+        "deskripsi": "Keripik singkong renyah dengan rasa gurih.",
+        "harga": "Rp15.000",
+        "gambar": "assets/images/keripik-singkong.jpg"
+    },
+    {
+        "nama": "Basreng Pedas",
+        "deskripsi": "Olahan bakso goreng dengan rasa pedas.",
+        "harga": "Rp18.000",
+        "gambar": "assets/images/basreng.jpg"
+    },
+    {
+        "nama": "Makaroni Balado",
+        "deskripsi": "Makaroni renyah dengan bumbu balado.",
+        "harga": "Rp17.000",
+        "gambar": "assets/images/makaroni-balado.jpg"
+    },
+    {
+        "nama": "Kerupuk Udang",
+        "deskripsi": "Kerupuk renyah dengan cita rasa udang.",
+        "harga": "Rp16.000",
+        "gambar": "assets/images/kerupuk-udang.jpg"
+    },
+    {
+        "nama": "Keripik Pisang",
+        "deskripsi": "Camilan pisang renyah dan nikmat.",
+        "harga": "Rp15.000",
+        "gambar": "assets/images/keripik-pisang.jpg"
+    },
+    {
+        "nama": "Keripik Balado",
+        "deskripsi": "Keripik dengan perpaduan rasa pedas dan gurih.",
+        "harga": "Rp18.000",
+        "gambar": "assets/images/keripik-balado.jpg"
+    },
+    {
+        "nama": "Rengginang",
+        "deskripsi": "Camilan tradisional yang renyah dan gurih.",
+        "harga": "Rp20.000",
+        "gambar": "assets/images/rengginang.jpg"
+    },
+    {
+        "nama": "Kerupuk Seblak",
+        "deskripsi": "Kerupuk dengan bumbu khas seblak pedas.",
+        "harga": "Rp15.000",
+        "gambar": "assets/images/kerupuk-seblak.jpg"
+    },
+    {
+        "nama": "Emping Melinjo",
+        "deskripsi": "Emping tradisional dengan rasa khas.",
+        "harga": "Rp20.000",
+        "gambar": "assets/images/emping-melinjo.jpg"
+    }
+]
