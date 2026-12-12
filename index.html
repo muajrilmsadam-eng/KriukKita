@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="KriukKita menyediakan berbagai pilihan makanan dan cemilan lezat untuk menemani setiap saat."
+    >
+
+    <title>KriukKita - Teman Ngemil Setiap Saat</title>
+
+    <!-- FAVICON -->
+    <link
+        rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍟</text></svg>"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <h1>KriukKita</h1>
+            <p>Teman Ngemil Setiap Saat</p>
+        </div>
+    </header>
+
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#katalog-produk">Katalog Produk</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#pesanan">Pemesanan</a>
+        <a href="#data-pesanan">Data Pesanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+
+    <!-- KONTEN UTAMA -->
+    <main>
+
+        <!-- BERANDA -->
+        <section id="beranda" class="hero">
+
+            <div class="hero-content">
+
+                <h2>Selamat Datang di KriukKita</h2>
+
+                <p>
+                    Nikmati berbagai pilihan makanan dan cemilan
+                    dengan rasa yang lezat dan harga terjangkau.
+                    KriukKita siap menemani waktu santai Anda.
+                </p>
+
+                <a href="#katalog-produk" class="tombol">
+                    Lihat Produk
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- KATALOG PRODUK -->
+        <section id="katalog-produk" class="produk-section">
+
+            <div class="section-title">
+
+                <h2>Katalog Produk</h2>
+
+                <p>
+                    Temukan berbagai pilihan cemilan favorit
+                    dari KriukKita.
+                </p>
+
+            </div>
+
+            <!-- STATUS AJAX -->
+            <p
+                id="statusProduk"
+                class="status-produk"
+                aria-live="polite"
+            >
+                Memuat produk...
+            </p>
+
+            <!-- PRODUK DITAMPILKAN MELALUI AJAX -->
+            <div
+                class="produk-container"
+                id="daftarProduk"
+            >
+            </div>
+
+        </section>
+
+
+        <!-- TENTANG KAMI -->
+        <section id="tentang" class="tentang-section">
+
+            <div class="section-title">
+                <h2>Tentang KriukKita</h2>
+            </div>
+
+            <div class="tentang-content">
+
+                <p>
+                    KriukKita merupakan usaha yang menyediakan
+                    berbagai pilihan makanan dan cemilan.
+                    Kami hadir untuk memberikan pengalaman
+                    menikmati cemilan yang lezat, berkualitas,
+                    dan terjangkau.
+                </p>
+
+                <p>
+                    Dengan beragam pilihan produk, KriukKita
+                    menjadi teman ngemil yang cocok untuk
+                    menemani aktivitas sehari-hari.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORM PEMESANAN -->
+        <section id="pesanan" class="pesanan-section">
+
+            <div class="section-title">
+
+                <h2>Form Pemesanan</h2>
+
+                <p>
+                    Silakan isi data berikut untuk melakukan
+                    pemesanan produk.
+                </p>
+
+            </div>
+
+            <form id="formPesanan">
+
+                <!-- NAMA PEMESAN -->
+                <div class="form-group">
+
+                    <label for="nama">
+                        Nama Pemesan
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama Anda"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- NOMOR WHATSAPP -->
+                <div class="form-group">
+
+                    <label for="whatsapp">
+                        Nomor WhatsApp
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="whatsapp"
+                        name="whatsapp"
+                        placeholder="Contoh: 081234567890"
+                        pattern="08[1-9][0-9]{7,10}"
+                        minlength="10"
+                        maxlength="13"
+                        title="Masukkan nomor Indonesia yang diawali 08 dan terdiri dari 10 sampai 13 angka."
+                        autocomplete="tel"
+                        inputmode="numeric"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PILIH PRODUK -->
+                <div class="form-group">
+
+                    <label for="produk">
+                        Pilih Produk
+                    </label>
+
+                    <select
+                        id="produk"
+                        name="produk"
+                        required
+                    >
+
+                        <option value="">
+                            -- Pilih Produk --
+                        </option>
+
+                        <option value="Keripik Singkong Original">
+                            Keripik Singkong Original
+                        </option>
+
+                        <option value="Basreng Pedas">
+                            Basreng Pedas
+                        </option>
+
+                        <option value="Makaroni Balado">
+                            Makaroni Balado
+                        </option>
+
+                        <option value="Kerupuk Udang">
+                            Kerupuk Udang
+                        </option>
+
+                        <option value="Keripik Pisang">
+                            Keripik Pisang
+                        </option>
+
+                        <option value="Keripik Balado">
+                            Keripik Balado
+                        </option>
+
+                        <option value="Rengginang">
+                            Rengginang
+                        </option>
+
+                        <option value="Kerupuk Seblak">
+                            Kerupuk Seblak
+                        </option>
+
+                        <option value="Emping Melinjo">
+                            Emping Melinjo
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- JUMLAH PESANAN -->
+                <div class="form-group">
+
+                    <label for="jumlah">
+                        Jumlah Pesanan
+                    </label>
+
+                    <input
+                        type="number"
+                        id="jumlah"
+                        name="jumlah"
+                        min="1"
+                        step="1"
+                        placeholder="Masukkan jumlah pesanan"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TOMBOL KIRIM -->
+                <button
+                    type="submit"
+                    class="tombol"
+                >
+                    Kirim Pesanan
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- DATA PESANAN -->
+        <section id="data-pesanan" class="data-pesanan-section">
+
+            <div class="section-title">
+
+                <h2>Data Pesanan</h2>
+
+                <p>
+                    Berikut merupakan daftar pesanan
+                    yang telah dimasukkan.
+                </p>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pemesan</th>
+                            <th>WhatsApp</th>
+                            <th>Produk</th>
+                            <th>Jumlah</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="daftarPesanan">
+
+                        <tr>
+                            <td colspan="6">
+                                Belum ada pesanan.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- KONTAK -->
+        <section id="kontak" class="kontak-section">
+
+            <div class="section-title">
+
+                <h2>Hubungi Kami</h2>
+
+                <p>
+                    Untuk informasi dan pemesanan lebih lanjut,
+                    silakan hubungi KriukKita melalui kontak berikut.
+                </p>
+
+            </div>
+
+            <div class="kontak-content">
+
+                <p>
+                    WhatsApp:
+
+                    <a
+                        href="https://wa.me/6285694994603"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        085694994603
+                    </a>
+                </p>
+
+                <p>
+                    Email:
+
+                    <a href="mailto:kriukkita2026@gmail.com">
+                        kriukkita2026@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 KriukKita.
+            Teman Ngemil Setiap Saat.
+        </p>
+
+    </footer>
+
+
+    <!-- JQUERY -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
