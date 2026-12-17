@@ -84,3 +84,4 @@ https://github.com/muajrilmsadam-eng/KriukKita
 ## 10. Video Tutorial UAS
 
 Link video tutorial akan ditambahkan setelah proses perekaman dan pengunggahan selesai.
+https://drive.google.com/file/d/14XbjhYAPc0AsWQ7uvtt1EKW2m1HRSKKX/view?usp=sharing
